@@ -23,7 +23,7 @@
   "author": "Julian Castano <julian@castano.app>",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.27.2",
+    "axios": "^1.12.0",
     "uuid": "^11.1.0"
   },
   "devDependencies": {
